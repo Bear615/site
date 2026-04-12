@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  web:
+    image: nginx:alpine
+    container_name: ais-site
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      # Uncomment below to use Let's Encrypt TLS certificates:
+      # - /etc/letsencrypt:/etc/letsencrypt:ro
