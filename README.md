@@ -1,6 +1,6 @@
 # AIS Mod — Download Site
 
-A clean, responsive, single-page website for downloading the **AIS** Minecraft mod.
+A clean, responsive, single-page website for downloading **AIS** — the **Automatic Inventory Sorting** Minecraft mod.
 
 ## 🚀 Deploy on a VPS (Docker — recommended)
 
@@ -61,4 +61,4 @@ site/
 | Mod name / description | `index.html` — hero section |
 | Download link | `index.html` — the `<a href="...">` in the Download section |
 | Stats numbers | `index.html` — `data-count` attributes on `.stat-num` elements |
-| Accent colour | `index.html` — `--accent` CSS variable |
+| Accent colours | `index.html` — the `--accent` and `--accent-2` CSS variables |
